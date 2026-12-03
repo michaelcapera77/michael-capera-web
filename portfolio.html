@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Portfolio | Michael Capera</title>
+	<meta name="description" content="Projects by Michael Capera: ecommerce, marketplaces, banking widgets, landing pages and AI apps.">
+	<link rel="icon" type="image/png" href="icons/cloud-icon.png">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap">
+	<link rel="stylesheet" href="css/fontello.css">
+	<link rel="stylesheet" href="css/main.css">
+	<link rel="stylesheet" href="css/portfolio.css">
+</head>
+
+<body>
+
+	<div class="background" aria-hidden="true"></div>
+
+	<!--=====================================
+	HEADER
+	======================================-->
+
+	<header class="site-header">
+		<a class="brand" href="index.html">
+			<img src="icons/cloud-icon.png" alt="">
+			<span>Michael Capera</span>
+		</a>
+
+		<button class="menu-toggle icon-menu" aria-label="Open menu" aria-controls="menu" aria-expanded="false"></button>
+
+		<nav class="menu" id="menu">
+			<a href="index.html">Home</a>
+			<a href="portfolio.html" aria-current="page">Portfolio</a>
+		</nav>
+	</header>
+
+	<!--=====================================
+	PROJECTS
+	======================================-->
+
+	<main class="portfolio">
+		<h1 class="portfolio-title">Portfolio</h1>
+
+		<ul class="projects">
+
+			<li>
+				<article class="card">
+					<h2 class="card-client"><a href="https://www.cohnecti.com/" target="_blank" rel="noopener noreferrer">Cohnecti</a></h2>
+					<p class="card-type">Roca ERP</p>
+					<p class="card-period">Software Engineer · 2026 – Present</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>Python</li>
+						<li>Django</li>
+						<li>React JS</li>
+						<li>Celery</li>
+						<li>AWS ECS</li>
+						<li>Terraform</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Roca ERP: cloud-native ERP platform for business operations and financial transactions.</p>
+						<ul>
+							<li>Develop Roca ERP features with a Python / Django backend and a React JS frontend.</li>
+							<li>Applied Spec-Driven Development (SDD): features are defined as specifications before implementation, keeping product, code and tests aligned.</li>
+							<li>Scaled core monolithic workflows by moving heavy processes to Celery workers running in Docker containers on AWS ECS.</li>
+							<li>Automated infrastructure with Terraform and CI/CD with Bitbucket Pipelines, reducing deployment time by 40%.</li>
+							<li>Built serverless microservices with AWS Lambda (Python) and API Gateway.</li>
+						</ul>
+						<p class="card-stack">Python · Django · Celery · React JS · Docker · AWS ECS · AWS Lambda · API Gateway · Terraform · Bitbucket Pipelines · RDS · DynamoDB</p>
+					</details>
+					<a class="card-link" href="https://rocaerp.com/" target="_blank" rel="noopener noreferrer">Go</a>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Banco de Bogotá</h2>
+					<p class="card-type">Banking software</p>
+					<p class="card-period">Software Engineer · 2021 – 2025</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>AWS Lambda</li>
+						<li>API Gateway</li>
+						<li>AppSync</li>
+						<li>DynamoDB</li>
+						<li>Stencil JS</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Serverless services and reusable web components for critical banking operations.</p>
+						<ul>
+							<li>Built serverless, high-availability applications with AWS Lambda (Node.js / Python), API Gateway and AppSync (GraphQL).</li>
+							<li>Created reusable Stencil.js web components to standardize UI development across the organization.</li>
+							<li>Managed high-volume DynamoDB and RDS databases for financial transactions.</li>
+							<li>Applied unit testing and TDD, and wrote API documentation.</li>
+						</ul>
+						<p class="card-stack">Node.js · Python · TypeScript · AWS Lambda · API Gateway · AppSync · DynamoDB · RDS · Terraform · Stencil JS</p>
+					</details>
+					<a class="card-link" href="https://www.bancodebogota.com/wps/portal/banco-de-bogota/bogota/personas" target="_blank" rel="noopener noreferrer">Go</a>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Casa Editorial El Tiempo</h2>
+					<p class="card-type">News site</p>
+					<p class="card-period">Software Engineer · 2021</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>HTML</li>
+						<li>SASS</li>
+						<li>JavaScript</li>
+						<li>PHP</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>High-traffic websites and landing pages for one of Colombia's largest media groups.</p>
+						<ul>
+							<li>Developed and optimized high-traffic websites and landing pages.</li>
+							<li>Delivered fully responsive, cross-browser interfaces with a focus on accessibility.</li>
+							<li>Worked closely with UX/UI designers to turn complex wireframes into usable interfaces.</li>
+						</ul>
+						<p class="card-stack">HTML · CSS · SASS · JavaScript · PHP</p>
+					</details>
+					<a class="card-link" href="https://www.eltiempo.com/" target="_blank" rel="noopener noreferrer">Go</a>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Agrapp.co</h2>
+					<p class="card-type">App</p>
+					<p class="card-period">Software Engineer · 2021</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>TypeScript</li>
+						<li>Angular</li>
+						<li>GraphQL</li>
+						<li>DynamoDB</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Agricultural platform with a modern Angular client backed by GraphQL and AWS.</p>
+						<ul>
+							<li>Built key application features with Angular.</li>
+							<li>Integrated GraphQL through Apollo Client for efficient data fetching.</li>
+							<li>Used DynamoDB and AWS APIs for data storage and application features.</li>
+						</ul>
+						<p class="card-stack">TypeScript · Angular · GraphQL · Apollo Client · DynamoDB · AWS</p>
+					</details>
+					<a class="card-link" href="https://www.agrapp.co/" target="_blank" rel="noopener noreferrer">Go</a>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Comprelo a domicilio</h2>
+					<p class="card-type">Marketplace</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>Laravel</li>
+						<li>Angular</li>
+						<li>MySQL</li>
+						<li>AWS</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Home-delivery marketplace with a Laravel API, an Angular storefront and AWS hosting.</p>
+						<p class="card-stack">PHP · Laravel · TypeScript · Angular · MySQL · AWS</p>
+					</details>
+					<a class="card-link" href="https://compreloadomicilio.com/co" target="_blank" rel="noopener noreferrer">Go</a>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Nevado Bit Software</h2>
+					<p class="card-type">Landing</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>Angular</li>
+						<li>Stencil JS</li>
+						<li>AppSync</li>
+						<li>API Gateway</li>
+						<li>PHP</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Software company landing page built with Angular and Stencil.js components, backed by AWS and a PHP MVC backend.</p>
+						<p class="card-stack">TypeScript · Angular · Stencil JS · AWS AppSync · API Gateway · PHP (MVC) · cPanel</p>
+					</details>
+					<a class="card-link" href="https://www.nevadobit.com/" target="_blank" rel="noopener noreferrer">Go</a>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">BitBot AI Lab</h2>
+					<p class="card-type">AI software landing</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>Vue JS</li>
+						<li>Node.js</li>
+						<li>JavaScript</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Landing page for an AI software lab, built with Vue JS and a Node.js backend.</p>
+						<p class="card-stack">Vue JS · Node.js · JavaScript · PHP · cPanel</p>
+					</details>
+					<p class="card-status">Inactive project</p>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">BitBot App</h2>
+					<p class="card-type">AI app prototype</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>Ionic</li>
+						<li>AWS</li>
+						<li>CloudFront</li>
+						<li>API</li>
+					</ul>
+					<p class="card-status">Inactive project</p>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Cursos Virtuales</h2>
+					<p class="card-type">Online courses</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>PHP</li>
+						<li>JavaScript</li>
+						<li>CSS3</li>
+						<li>HTML5</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Online courses platform built with PHP following the MVC pattern.</p>
+						<p class="card-stack">PHP (MVC) · JavaScript · jQuery · HTML5 · CSS3 · SQL</p>
+					</details>
+					<p class="card-status">Inactive project</p>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Medical App</h2>
+					<p class="card-type">App</p>
+					<p class="card-period">Backend Developer · 2019 – 2020</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>PHP</li>
+						<li>AJAX</li>
+						<li>jQuery</li>
+						<li>SQL</li>
+						<li>JavaScript</li>
+						<li>HTML5</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Web application for the medical sector, built end to end on the backend.</p>
+						<ul>
+							<li>Led full-cycle backend development, managing data flow and application logic.</li>
+							<li>Structured the code with the MVC pattern for maintainability.</li>
+							<li>Designed and optimized the database for efficient data access.</li>
+						</ul>
+					</details>
+					<p class="card-status">Inactive project</p>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">El Madrugón</h2>
+					<p class="card-type">Ecommerce marketplace</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>Angular</li>
+						<li>Firebase</li>
+						<li>PHP</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Ecommerce marketplace built mainly with Angular and Firebase, with PHP services.</p>
+						<p class="card-stack">TypeScript · Angular · Firebase · PHP · JSON</p>
+					</details>
+					<p class="card-status">Inactive project</p>
+				</article>
+			</li>
+
+			<li>
+				<article class="card">
+					<h2 class="card-client">Andreas83</h2>
+					<p class="card-type">Ecommerce</p>
+					<p class="card-period">Web Developer · 2018 – 2019</p>
+					<p class="card-label">Technologies</p>
+					<ul class="tech">
+						<li>HTML5</li>
+						<li>CSS3</li>
+						<li>JavaScript</li>
+						<li>jQuery</li>
+						<li>PHP</li>
+						<li>SQL</li>
+					</ul>
+					<details class="card-details">
+						<summary>Details</summary>
+						<p>Ecommerce web applications built and maintained for the client's business.</p>
+						<ul>
+							<li>Built and maintained web applications with PHP, JavaScript, HTML and CSS.</li>
+							<li>Applied the MVC pattern to keep the code scalable.</li>
+							<li>Improved interactivity with jQuery and helped define technical requirements with the client.</li>
+						</ul>
+					</details>
+					<p class="card-status">Inactive project</p>
+				</article>
+			</li>
+
+		</ul>
+	</main>
+
+	<!--=====================================
+	FOOTER
+	======================================-->
+
+	<footer class="site-footer">
+		<p>&copy; <span id="year">2026</span> Michael Capera</p>
+	</footer>
+
+	<script src="js/main.js"></script>
+</body>
+</html>
